@@ -1,143 +1,882 @@
 #EXTM3U
 
-
-
-
-
-             ==========NASIONAL===========
-
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjxw6WRd9xYbW32DdRtj_Ss1zxwzbZdqoe_mECGfdY7kdD56GphocBouJKs3yAUt8yg1rWI-0eHCgCdYYX8AQOqH0-Hz3egnZ_Tc5tiGl223c5a6DLSYpuumq5satujOP_0Y7Dyron_DPfs15Rw_E3Oe9UJ3Fvv2sc8YTv3gqig7p3RboYEfkOG4aV5QbE", MNCTV HD
-https://tv.casindo.org/hls/54/54.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/RCTI.png"" tvg-id="RCTI.id" tvg-name="ID: RCTI" group-title="NASIONAL",RCTI HD
-https://tv.casindo.org/hls/51/51.m3u8
-
-#EXTINF:-1 group-title="NASIONAL" tvg-id="" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/GTV-1.png",GTV HDhttps://tv.casindo.org/hls/57/57.m3u8
-
-#EXTINF:-1 tvg-id="18" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/inews.png" group-title="NASIONAL",INEWS HD
-https://tv.casindo.org/hls/52/52.m3u8
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/SCTV-1.png", SCTV HD
-https://tv.casindo.org/hls/55/55.m3u8
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/indosiar.png", INDOSIAR HD
-http://tv.casindo.org/hls/56/56.m3u8
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/antv.png", ANTV HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=251c384e846841abafa1f7c723d57e66:e45b06a38cd261b74c5160f0912c042f
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/0a6c6b1534444ab4bd903af8761e6747/index.mpd
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/tv1.png", TVONE HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
-https://op-group1-swiftservehd-1.dens.tv/h/h40/02.m3u8
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/alexjekrex/TV_Logo/refs/heads/main/MD%20TV.png", MDTV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://op-group1-swiftservehd-1.dens.tv/h/h223/01.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/Moji.png" group-title="NASIONAL",MOJI HD
-https://iptv.lancartech.co.id:443/Farhan@90/18062025/23
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/rtv-1.png", RTV 
-#EXTVLCOPT:http-referrer=http://www.dens.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-http://op-group1-swiftservehd-1.dens.tv/h/h10/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=RTV
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alexjekrex/TV_Logo/refs/heads/main/CNN%20Indonesia.png" group-title="NASIONAL",CNN INDONESIA
-https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/master.m3u8
-
-#EXTINF:0 tvg-country="FR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Sin_Po_TV.svg/1024px-Sin_Po_TV.svg.png" group-title="NASIONAL",SINPO TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="210" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2c196d7f-e680-4c64-8c17-22e790de164d.jpg" tvg-name="TRANS TV", TRANS TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://sweet-night-1d1d.worst.workers.dev/play?id=19046&type=drm
-https://sweet-night-1d1d.worst.workers.dev/play.mpd?id=19046&type=dash
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/daaitv-1.png", DAAI TV
-#EXTVLCOPT:http-referrer=http://www.dens.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-http://op-group1-swiftservesd-1.dens.tv/s/s182/index2.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=DAAI_TV
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/83/MagnaChannel.png/revision/latest?cb=20200805135934" group-title="NASIONAL",MAGNA CHANNEL
-https://edge.medcom.id/live-edge/smil:magna.smil/chunklist_w657754957_b3884000_sleng.m3u8
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://github.com/Qingtvnew/test/raw/main/kompastv%20(2).png", KOMPASTV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-http://op-group1-swiftservehd-1.dens.tv/h/h234/02.m3u8
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://github.com/Qingtvnew/test/raw/main/metrotv-1%20(2).png", METROTV
-http://op-group1-swiftservehd-1.dens.tv/h/h12/01.m3u8
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://mrpw.ptmnc01.verspective.net/?deviceId=MTI3MTQzMjItYjdkNi0zNGVkLThkZjEtNDVkOWFkNDUwZDJh
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/210-trans-tv.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://github.com/Qingtvnew/test/raw/main/trans-tv%20(1).png", TRANSTV HD
-http://exm3u.extraott.com:80/live/ZUL96376/UG4VTW4E/191805.m3u8
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
-#https://why.biz.id/Iptv/oxygen.php?id=transtv
-
-
-#EXTINF:-1 tvg-id="Trans7" tvg-url="https://www.bevy.be/bevyfiles/indonesiapremium3.xml" tvg-logo="https://github.com/Qingtvnew/test/raw/main/trans7%20(1).png" group-title="NASIONAL",TRANS7 HD
-http://exm3u.extraott.com:80/live/ZUL96376/UG4VTW4E/191804.m3u8
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
-#https://why.biz.id/Iptv/oxygen.php?id=trans7
-
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://github.com/Qingtvnew/test/raw/main/TVRI.png", TVRI 
-https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://github.com/Qingtvnew/test/raw/main/jakTV.png", JAKTV 
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://mrpw.ptmnc01.verspective.net/?deviceId=ZmFiYmFjZmQtYzYyZi0zMGQxLWIzZTctNWFiMzZjMDA1ZWZl
-#EXTVLCOPT:http-referrer=http://www.dens.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-http://op-group1-swiftservesd-1.dens.tv/s/s123/index2.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=Jak_tv
-
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://github.com/Qingtvnew/test/raw/main/jtv.png", JTV 
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="201" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/59e42ba7-a1d7-45af-a69e-8ca05ca51029.jpg" tvg-name="TRANS 7", TRANS 7
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=96528db3a2fc4bf3a415f2c5c274b79c:3d77cf2d7ef8385d4c5fc876b742610a
-https://atemecdnbalancer-voe.sysln.id/live/eds/JTV/mpd/JTV.mpd
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/201-trans-7.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 group-title="NASIONAL" tvg-logo="https://raw.githubusercontent.com/alexjekrex/TV_Logo/refs/heads/main/BTV.png", BTV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://op-group1-swiftservehd-1.dens.tv/h/h129/S4/mnf.m3u8?app_type=web&userid=lite&chname=btv
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="212" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/0cc347d7-f3dc-49e8-ac20-53f4c3257019.jpg" tvg-name="CNN INDONESIA", CNN INDONESIA
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/212-cnn-indonesia.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 group-title="NASIONAL" tvg-id="mentaritv.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/78/Mentari_TV.png",MENTARI TV
-https://cdn08jtedge.indihometv.com/dassdvr/134/mentaritv/manifest.mpd
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="213" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/ea2f3817-add8-44b7-b222-664cacd221ca.jpg" tvg-name="CNBC INDONESIA", CNBC INDONESIA
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/213-cnbc-indonesia.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/3/3b/Logo_Jawapos_TV.png/150px-Logo_Jawapos_TV.png" group-title="NASIONAL", JAWA POS TV
-https://jawapostv.siar.us/jawapostv/live/playlist.m3u8
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="211" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/cfc9d256-0421-447e-9aae-431db3de77c3.png" tvg-name="METROTV", METROTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/211-metrotv.mpd?nomor_whatsapp=%2B639551630010
 
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="363" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/930c8097-dc6b-4161-b414-d7a70b0b8b98.png" tvg-name="TVONE", TVONE
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/363-tvone.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 tvg-id="MNCNews.id" tvg-logo="https://raw.githubusercontent.com/alexjekrex/TV_Logo/refs/heads/main/Sindonews%20tv.png" group-title="NASIONAL", SINDONEWS TV
-#EXTVLCOPT:http-referrer=https://www.indihometv.com/
-#EXTVLCOPT:http-user-agent=IndiHomeTV/8.7.12 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
-https://cdn10jtedge.indihometv.com/atm/DASH/mncnews/manifest.mpd
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="215" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/5c547aea-58b4-403c-97cb-400d033b31eb.png" tvg-name="SCTV", SCTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/215-sctv.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 tvg-name="CNBC INDONESIA" tvg-logo="https://i.imgur.com/kgbMZrT.png" group-title="NASIONAL",CNBC INDONESIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
-https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/master.m3u8
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="216" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/f86ac7c8-ed6b-4d19-9be2-1d3fdf3e97a3.png" tvg-name="INDOSIAR", INDOSIAR
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/216-indosiar.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 tvg-id="Entertainment - [Channel 86].id" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b1/Ent_%282020%29.png" group-title="NASIONAL",ENTERTAINMENT
-#EXTVLCOPT:http-referrer=https://www.visionplustv.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
-http://202.80.222.20/cdn/iptv/Tvod/001/channel2000013/1024.m3u8
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="217" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/15c10f90-4304-4410-a418-67891b5c185d.png" tvg-name="RCTI", RCTI
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/217-rcti.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 tvg-id="Nusantara TV" tvg-url="https://www.bevy.be/bevyfiles/indonesiapremium3.xml" tvg-logo="https://raw.githubusercontent.com/alexjekrex/TV_Logo/refs/heads/main/Nusantara%20tv.png" group-title="NASIONAL",NUSANTARA TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, seperti Gecko) Chrome/109.0.0.0 Safari/537.36
-https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="218" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/419ddbb6-dc83-4e1a-89e6-13c6c9422577.png" tvg-name="GTV", GTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/218-gtv.mpd?nomor_whatsapp=%2B639551630010
 
-#EXTINF:-1 tvg-id="GARUDATV.id" tvg-url="https://i.ibb.co.com/nqmdRKkn/Garudatv-removebg-preview.png" group-title="NASIONAL",GARUDA TV HD
-#EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, seperti Gecko) Chrome/109.0.0.0 Safari/537.36
-https://hgmtv.com:19360/garudatvlivestreaming/1080p.m3u8
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="243" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/912d53a1-8222-40e0-8e97-affb43129850.jpg" tvg-name="JAKTV", JAKTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/243-jaktv.mpd?nomor_whatsapp=%2B639551630010
 
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="245" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/e1d6bd56-4209-4337-b0f7-553fb6fdec9a.png" tvg-name="BTV", BTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/245-btv.mpd?nomor_whatsapp=%2B639551630010
 
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="220" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/f0771c7b-d473-4fa4-ad0f-cdffd4bc0ac5.jpg" tvg-name="KOMPAS TV", KOMPAS TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/220-kompas-tv.mpd?nomor_whatsapp=%2B639551630010
 
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="221" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/b717b7b9-4dab-4e80-8221-9bd42d3f26f1.png" tvg-name="MDTV", MDTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/221-mdtv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="246" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/f4bd6cd9-d8a5-4f42-8dce-7f332ec55940.jpg" tvg-name="RTV", RTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/246-rtv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="222" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/788c4e9e-363d-47f7-9ef5-6ee1d9dd2619.png" tvg-name="MNC TV", MNC TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/222-mnc-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="223" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/6e55c83f-b399-4884-8b57-273acb663344.png" tvg-name="TVRI", TVRI
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/223-tvri.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="364" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/804a0414-edd9-4e16-bd7e-1fbb593525ec.png" tvg-name="ANTV", ANTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/364-antv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="284" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/52d0d978-6550-4935-9899-aa78db628fff.png" tvg-name="JTV", JTV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/284-jtv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="214" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/c2f01ed0-b8ba-45ae-8b44-dc09e69aaaa9.png" tvg-name="BERITA SATU", BERITA SATU
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/214-berita-satu.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="219" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/dc7d7072-39d4-4978-bc34-4e7654fe4469.jpg" tvg-name="GARUDA TV", GARUDA TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/219-garuda-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="229" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/f124427a-931e-47d1-ab50-1b29a7a3e406.jpg" tvg-name="CELESTIAL MOVIES", CELESTIAL MOVIES
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/229-celestial-movies.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="230" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/5613ec24-ed04-42e5-917b-dee0e0ec074a.png" tvg-name="BIOSKOP INDONESIA", BIOSKOP INDONESIA
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/230-bioskop-indonesia.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="232" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/6bec4b1b-262f-44e0-821f-a3897ce93251.jpg" tvg-name="THRILL", THRILL
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/232-thrill.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="185" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/8c6fb1a8-44f6-4d20-9093-fb4bb93bc5cd.jpg" tvg-name="MOVIES NEWS", MOVIES NEWS
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/185-movies-news.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="ANAK" tvg-id="248" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/6e735e2f-e7db-47ec-b13b-23d3a0342124.jpg" tvg-name="CARTOON TV PREMIUM", CARTOON TV PREMIUM
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/248-cartoon-tv-premium.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="ANAK" tvg-id="249" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9e422d53-5c00-49ea-8422-e2a3f1e03f70.jpg" tvg-name="CARTOON TV", CARTOON TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/249-cartoon-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="ANAK" tvg-id="186" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/76e39ba2-62b9-4f96-90ae-3de803edb400.png" tvg-name="DUNIA ANAK", DUNIA ANAK
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/186-dunia-anak.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="ANAK" tvg-id="250" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/87c43b67-b234-41a8-b188-ae6b498a40b4.jpg" tvg-name="CARTOON TV CLASSIC", CARTOON TV CLASSIC
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/250-cartoon-tv-classic.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="EDUKASI" tvg-id="205" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/c4fc7584-4cc2-47aa-b338-88261cab560a.jpg" tvg-name="KNOWLEDGE", KNOWLEDGE
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/205-knowledge.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="234" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/d100b11b-7c0b-431d-b887-c4c5eabaee46.jpg" tvg-name="CGTN DOCUMENTARY", CGTN DOCUMENTARY
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/234-cgtn-documentary.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="247" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/64efefa1-5f19-47e4-ac3d-7a871b590a23.jpg" tvg-name="CHANNEL JOWO", CHANNEL JOWO
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/247-channel-jowo.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="HIBURAN UMUM" tvg-id="263" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/b2b24ee2-1a34-4fb2-af2f-2a00a28d15c9.png" tvg-name="NSERT", NSERT
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/263-nsert.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="615" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/5b003f96-2b21-4a0d-80ed-53cc84908a53.png" tvg-name="SPESIAL DUNIA LAIN", SPESIAL DUNIA LAIN
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/615-spesial-dunia-lain.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="265" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/4f477c14-5ec0-47d2-9665-925fe0056c64.png" tvg-name="DUNIA LAIN", DUNIA LAIN
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/265-dunia-lain.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="266" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/934d3d55-c1c5-4570-afc4-428e0bf0c86d.png" tvg-name="CCTV4", CCTV4
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/266-cctv4.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="267" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/fb33f9d0-75ea-409d-8898-9d8111c4211c.png" tvg-name="TV5 MONDE", TV5 MONDE
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/267-tv5-monde.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="268" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/1b5b6dab-c6e7-4109-8813-273c05910c53.jpg" tvg-name="ONE TV", ONE TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/268-one-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="274" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9a3142d7-c566-476f-b6f8-d0d7350b2733.jpg" tvg-name="TRAVEL TV", TRAVEL TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/274-travel-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="208" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2c888072-873a-4b67-b104-27f7ee5caa63.png" tvg-name="EAT N GO", EAT N GO
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/208-eat-n-go.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="196" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/edc764c8-f879-4c80-aa9e-b7ba8bff73f7.jpg" tvg-name="FASHION TV", FASHION TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/196-fashion-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="277" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/dcbc4bc6-19c3-4719-9ee7-587aa3edffea.jpg" tvg-name="GAMING TV", GAMING TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/277-gaming-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="278" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2dbb1a79-69ac-4b91-9e9a-1d42e79963b5.jpg" tvg-name="DENS FOOD CHANNEL", DENS FOOD CHANNEL
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/278-dens-food-channel.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="279" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2e8b912a-015c-41c4-97bf-ea248c0b35e0.jpg" tvg-name="DENS PLAY CHANNEL", DENS PLAY CHANNEL
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/279-dens-play-channel.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="251" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/eaa4d0a4-af9f-4fc6-96a7-5d9427a9d41a.jpg" tvg-name="SUPERYACHT TV", SUPERYACHT TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/251-superyacht-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="280" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/a06f0dd7-751f-442a-98bc-e6cad4b4f18d.jpg" tvg-name="DENS SHOW BIZZ", DENS SHOW BIZZ
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/280-dens-show-bizz.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="195" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/5532f74e-07ee-4a70-b7d4-b5233778381d.png" tvg-name="MUSIK INDONESIA", MUSIK INDONESIA
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/195-musik-indonesia.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="GAYA HIDUP" tvg-id="281" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/3974fd33-9c3a-44b2-acdb-66c90f9492e5.jpg" tvg-name="SONG TV", SONG TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/281-song-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="238" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/39653372-7cd3-47ec-8df0-4da9e979e946.png" tvg-name="ABC AUSTRALIA", ABC AUSTRALIA
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/238-abc-australia.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="HIBURAN UMUM" tvg-id="209" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/10dc34b0-674b-42fe-901f-d75a45de415a.png" tvg-name="CHANNEL NEWSASIA", CHANNEL NEWSASIA
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/209-channel-newsasia.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="237" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/dc57da9a-b87b-4145-b2ac-fead00387d1e.jpg" tvg-name="CNBC ASIA", CNBC ASIA
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/237-cnbc-asia.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="197" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/120d8d56-bd33-442d-b3c1-9c7581e5d18a.png" tvg-name="AL JAZEERA", AL JAZEERA
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/197-al-jazeera.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="199" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/4036a8be-13af-48db-88e0-6c037320f52b.png" tvg-name="EURONEWS", EURONEWS
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/199-euronews.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="258" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/3888cfeb-554b-4ae9-81f6-2e44a707f2b1.png" tvg-name="FRANCE 24", FRANCE 24
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/258-france-24.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="259" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/b222c8a2-83eb-40d4-a716-ead1379d7b9e.jpg" tvg-name="CGTN", CGTN
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/259-cgtn.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="260" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/423c22b4-75af-470c-92b9-0ce3406c8f75.jpg" tvg-name="RUSSIA TODAY", RUSSIA TODAY
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/260-russia-today.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="261" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/0d652a6e-a7c8-4561-8ea8-c9f37acfd9a4.png" tvg-name="ARIRANG", ARIRANG
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/261-arirang.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="INTERNASIONAL" tvg-id="283" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/7f7b868a-ce07-46c1-bd1d-fa1ec36dc8f1.png" tvg-name="WION TV", WION TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/283-wion-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="204" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/6dfdad6d-7624-417e-b856-275fd34c9321.png" tvg-name="AL QURAN AL KAREEM", AL QURAN AL KAREEM
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/204-al-quran-al-kareem.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="187" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/1b908432-e3a7-4d39-ba32-1acc69966989.jpg" tvg-name="TVMU", TVMU
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/187-tvmu.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="239" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/8f63ea40-deea-4756-b93a-d19a9a3dbe2a.jpg" tvg-name="TV9", TV9
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/239-tv9.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="240" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9e6c3b4e-129e-4fcb-963e-957098927079.jpg" tvg-name="NABAWI TV", NABAWI TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/240-nabawi-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="244" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/84b254cf-472f-47ab-9ddb-29d2114f180c.jpg" tvg-name="DAYSTAR", DAYSTAR
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/244-daystar.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="241" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/706612c8-0d26-483e-b2fd-6baf2dec262b.jpg" tvg-name="DAAI TV", DAAI TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/241-daai-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="594" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/56c72279-6125-4b52-8460-9fe65b7905fc.png" tvg-name="HOPE CHANNEL", HOPE CHANNEL
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/594-hope-channel.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="242" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/48b43602-802f-4e02-996f-25683da4d173.jpg" tvg-name="PIJAR TV", PIJAR TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/242-pijar-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="RELIGI" tvg-id="200" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/a445911e-df40-413d-b4d5-59cff4b342cc.png" tvg-name="KHAZANAH", KHAZANAH
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/200-khazanah.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="OLAHRAGA" tvg-id="203" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/e5009dc7-2cae-4c8a-aa38-36bc224f7b8b.jpg" tvg-name="GOLF PLUS ID", GOLF PLUS ID
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/203-golf-plus-id.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="OLAHRAGA" tvg-id="252" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/df2bdc3d-9bc6-43ca-a4e6-2002d47fdac1.jpg" tvg-name="FOOTBALL TV", FOOTBALL TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/252-football-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="OLAHRAGA" tvg-id="253" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/f974ea07-54bf-4463-854a-fbbe51a70cc3.jpg" tvg-name="SPORTS TV", SPORTS TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/253-sports-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="OLAHRAGA" tvg-id="254" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/17f217c6-7009-45de-a54e-e7b15fa5f061.jpg" tvg-name="XTREM SPORTS", XTREM SPORTS
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/254-xtrem-sports.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="TV NASIONAL" tvg-id="VFZSSSBTcG9ydA" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9e14b89e-d803-454f-a35a-752163f30803.png" tvg-name="TVRI SPORT", TVRI SPORT
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/224-tvri-sport.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="OLAHRAGA" tvg-id="U3BlZWQgVFY" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/8e4b7fc8-624a-4d99-ae7c-a75ed13ede9a.jpg" tvg-name="SPEED TV", SPEED TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/255-speed-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="OLAHRAGA" tvg-id="RmlnaHQgVFYgUHJlbWl1bQ" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/65030d16-c4fc-4c89-9b03-1b809797964f.jpg" tvg-name="FIGHT TV PREMIUM", FIGHT TV PREMIUM
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/256-fight-tv-premium.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="HIBURAN UMUM" tvg-id="UFNKIFRW" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/310a7a17-0149-4623-b375-5fa1a47f2484.jpg" tvg-name="PSJ TV", PSJ TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/257-psj-tv.mpd?nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="zeebioskop" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/17ffd135-8de7-4ee0-ad5f-d91bcf4ccffc.png" tvg-name="ZEE BIOSKOP", ZEE BIOSKOP
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/manual-zeebioskop.mpd?hidden=WmVlIEJpb3Nrb3A&nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="ANAK" tvg-id="cartoonnetwork" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/1e99560e-9c76-4f32-a49b-4b6c4fbad0ac.jpg" tvg-name="CARTOON NETWORK", CARTOON NETWORK
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/manual-cartoonnetwork.mpd?hidden=Q2FydG9vbiBOZXR3b3Jr&nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="warner_tv" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9f2eaa6d-c14b-4449-aa28-8226ee4e22ed.png" tvg-name="WARNER TV", WARNER TV
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/manual-warner_tv.mpd?hidden=V2FybmVyIFRW&nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="FILM" tvg-id="cinema_world" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/aa0b92a1-60c1-4a7f-83ee-432c7323c97a.jpg" tvg-name="CINEMA WORLD", CINEMA WORLD
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/manual-cinema_world.mpd?hidden=Q2luZW1hIFdvcmxk&nomor_whatsapp=%2B639551630010
+
+#EXTINF:-1 group-title="ANAK" tvg-id="cartoonito" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2947e0d9-2d5f-4c82-aad0-695ac787adc4.jpg" tvg-name="CARTOONITO", CARTOONITO
+#EXTHTTP:{"Cookie":"is_user_v3=Y; access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4NzE1MjA3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.8vZEWX36fBUSgd8J0X-3yRqQspDit1vRIyjoZ1-vLe0; refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2VfaWQiOiJ3ZWJfYnJvd3NlciIsImVtYWlsIjoiUHVueUB0b2tlLmNvbSIsImV4cCI6MTc4OTY1NzY3OCwiaG90ZWxfaWQiOm51bGwsImhvdGVsX25hbWUiOm51bGwsImlzX2IyYiI6ZmFsc2UsImlzX2RldmljZV91bnBhaXJlZCI6ZmFsc2UsImlzX3R2IjpmYWxzZSwiaXNwX2lkIjoiNiIsImlzcF9uYW1lIjoiVHJhbnN2aXNpb24iLCJqdGkiOiIzYmI4MTFkOS0zZTM1LTRhNjEtYjVlMS0xODQ2ZTM3YTgwODMiLCJwYWNrYWdlX2xpc3QiOm51bGwsInBob25lIjoiIiwicm9sZV9pZCI6IjkiLCJ1c2VyX2lkIjo3ODUzOTl9.7nFfDz9F8EDFV7mF60ptqfvHsm96TEC7tuzXSNER3R4; device_fp=U2FsdGVkX1+zFkliddqcD5UbfM+A+bfWe3zrgT+zV51lkm2sCc5p8V+Qtz7qGPmumcxsbohSDz7ZIP3FB2PaCNBiQFekp9QemMM7WJjbmG+w5dHJ85JPSoN5TwRdVx996D0FbJujTS51L2eeSMW9SPw26j\/hNVm\/8VYhuEKxhcwgNUw\/hzbw4gBtz\/WxWJ62OTkpa0jpiNwS4jVZF16SanUUgqYgw73qTCKMCxjxtlHsjls4ZyatLG7Lx9IJakv+CXbRtXYVSAfpflbgJKfGJ\/9flRrE5dUPTCzMiDhuj8h39oEQYtvjYTSRCAD9gwzpW33EtwqoYpOIBHQE4hcf5A==;","Referer":"https:\/\/www.cubmu.com\/","Origin":"https:\/\/www.cubmu.com","User-Agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/136.0.0.0 Safari\/537.36"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be13e795b7e14b4b8f309a0d97041967:cd422725a8764a6d9dfe7a950b5a8733
+https://tukangmalingcubmu.ervinkasep01.workers.dev/stream/manual-cartoonito.mpd?hidden=Q2FydG9vbml0bw&nomor_whatsapp=%2B639551630010
 
